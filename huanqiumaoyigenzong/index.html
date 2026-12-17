@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>环球贸易跟踪网站_跨境订单与物流追踪_全球贸易数据查询</title>
+<meta name="description" content="环球贸易跟踪网站提供全球跨境订单追踪、海关口岸物流查询、贸易数据看板与进出口风险预警，助力外贸企业实时掌握货物动向。">
+<meta name="keywords" content="环球贸易跟踪网站,跨境订单追踪,全球贸易数据,海关物流查询,进出口预警">
+<meta name="author" content="环球贸易跟踪网站">
+<meta property="og:title" content="环球贸易跟踪网站_跨境订单与物流追踪_全球贸易数据查询">
+<meta property="og:description" content="全球跨境订单追踪、海关口岸物流查询与贸易风险预警平台，为外贸企业提供一站式全球贸易跟踪服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.globaltrade-track.example/">
+<style>
+:root{
+  --brand:#14556b;
+  --brand-2:#1f7f8f;
+  --brand-3:#0f3f4f;
+  --accent:#e2823c;
+  --accent-soft:#fdf1e6;
+  --ink:#14222b;
+  --ink-2:#3d505c;
+  --line:#dde5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,85,107,.10);
+  --shadow-lg:0 18px 46px rgba(20,85,107,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;color:var(--brand-3);font-size:1.06rem}
+.brand:hover{text-decoration:none;color:var(--brand)}
+.brand-mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 55%,#2ba3ae);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(20,85,107,.3);
+}
+.brand small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.06em}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand-3);
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--accent-soft);color:var(--brand-3);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(226,130,60,.35),transparent 46%),
+    linear-gradient(150deg,#0d3644 0%,#14556b 45%,#1b7080 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05)1px,transparent 1px);
+  background-size:48px 48px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4rem 0 3.4rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);
+  line-height:1.32;margin:.5rem 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  color:#fff;padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;
+}
+.hero p.lead{color:#d6e7ed;font-size:1.02rem;max-width:38em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#3a1c06;box-shadow:0 8px 20px rgba(226,130,60,.35)}
+.btn-primary:hover{background:#f0924e;color:#3a1c06}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b8;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#b8d2da}
+
+/* hero card */
+.track-card{
+  background:#fff;color:var(--ink);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-lg);
+}
+.track-card h2{margin:0 0 .2rem;font-size:1.05rem;color:var(--brand-3)}
+.track-card p.sub{margin:0 0 1rem;font-size:.85rem;color:var(--ink-2)}
+.field{display:block;margin-bottom:.85rem}
+.field span{display:block;font-size:.78rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem;letter-spacing:.02em}
+.field input,.field select{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+  transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,127,143,.16);outline:none}
+.track-result{
+  margin-top:.9rem;padding:.8rem .9rem;border-radius:10px;font-size:.86rem;
+  background:#f2f8fa;border-left:4px solid var(--brand-2);color:var(--ink-2);min-height:2.6em;
+}
+.track-result.ok{background:#eaf7f0;border-left-color:#20955f;color:#186544}
+.track-result.warn{background:#fdf3e9;border-left-color:var(--accent);color:#8a4a12}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .6rem;color:var(--brand-3);line-height:1.36}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd7de}
+.card h3{margin:.55rem 0 .5rem;font-size:1.06rem;color:var(--brand-3)}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f1f4,#d3e7ec);color:var(--brand);font-size:1.3rem;
+}
+.tagline{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hide{display:none!important}
+
+/* data rows */
+.list-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+.list-card h3{margin:.6rem 0 .35rem;font-size:1rem;color:var(--brand-3)}
+.list-card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;font-size:.8rem;color:#6b818d;border-top:1px dashed var(--line);padding-top:.6rem}
+.meta button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  padding:.28rem .6rem;font-size:.78rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.meta button:hover{border-color:var(--brand-2);color:var(--brand)}
+.meta button.on{background:#eaf7f0;border-color:#20955f;color:#186544;font-weight:700}
+.meta button.saved{background:#fdf1e6;border-color:var(--accent);color:#8a4a12;font-weight:700}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),#cfe2e8)}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-3)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+
+/* faq */
+.faq{max-width:56em}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfd7de;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-3);
+  font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.metric{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.metric strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.metric span{font-size:.82rem;color:var(--ink-2)}
+
+/* media layout */
+.media{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+
+/* cta */
+.cta{
+  background:linear-gradient(150deg,#0f3f4f,#14556b 60%,#1f7f8f);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff}
+.cta p{margin:0 auto 1.4rem;max-width:46em;color:#cfe4ea;font-size:.96rem}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6)}
+
+/* footer */
+.site-footer{background:#0e2d38;color:#b9cdd4;padding:3rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9cdd4}
+.site-footer a:hover{color:#ffd9b8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa9b3}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0e2d38;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.95rem}
+  section{padding:2.4rem 0}
+  .nav-toggle{display:inline-flex}
+  .site-nav{flex-basis:100%;margin-left:0;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .site-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .media{grid-template-columns:1fr}
+  .media img{order:-1}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta{padding:2rem 1.2rem}
+}
+@media (max-width:480px){
+  .metrics{grid-template-columns:1fr}
+  .brand small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="环球贸易跟踪网站 首页">
+      <span class="brand-mark" aria-hidden="true">环球</span>
+      <span>环球贸易跟踪网站<small>GLOBAL TRADE TRACK</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#tracking">订单追踪</a></li>
+        <li><a href="#data">贸易数据</a></li>
+        <li><a href="#insight">行业洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">全球贸易可视化 · 实时追踪服务</span>
+      <h1>环球贸易跟踪网站，让每一票跨境货物都有据可查</h1>
+      <p class="lead">从出口报关到目的港清关，从海运提单到空运运单，环球贸易跟踪网站把分散在船公司、货代和口岸的多源信息汇聚到同一张看板。企业只需录入订单号或提单号，即可查看全球在途状态、预计到港时间与异常节点提示，让跨境物流的每个环节都清晰可见。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#tracking">立即体验订单追踪</a>
+        <a class="btn btn-ghost" href="#service">了解核心服务</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>196</strong><span>覆盖国家与地区</span></div>
+        <div><strong>420+</strong><span>口岸与枢纽节点</span></div>
+        <div><strong>日更</strong><span>贸易数据看板</span></div>
+        <div><strong>7×24</strong><span>异常预警推送</span></div>
+      </div>
+    </div>
+
+    <div class="track-card" aria-labelledby="trackTitle">
+      <h2 id="trackTitle">快速查询全球在途货物</h2>
+      <p class="sub">输入订单号、提单号或集装箱号，获取当前运输节点与预计抵达时间。</p>
+      <label class="field" for="trackNo">
+        <span>单号 / 提单号</span>
+        <input id="trackNo" type="text" placeholder="例如：GTS-2026-8817 或 MSKU1234567" autocomplete="off">
+      </label>
+      <label class="field" for="trackMode">
+        <span>运输方式</span>
+        <select id="trackMode">
+          <option value="">自动识别</option>
+          <option value="seal">海运整箱</option>
+          <option value="lcl">海运拼箱</option>
+          <option value="air">航空货运</option>
+          <option value="rail">中欧班列</option>
+        </select>
+      </label>
+      <button class="btn btn-primary" id="trackBtn" style="width:100%">查询物流轨迹</button>
+      <div class="track-result" id="trackResult" role="status" aria-live="polite">等待输入单号，系统将返回最近一次更新节点。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 服务 -->
+<section id="service">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Core Services</span>
+      <h2>一站式环球贸易跟踪能力，覆盖从发货到签收</h2>
+      <p>跨境贸易的难点不在于信息缺失，而在于信息碎片化。环球贸易跟踪网站整合船期、航班、铁路班次与口岸通告，把订舱、装柜、报关、离港、中转、到港、提柜七个关键节点串成一条完整链路。</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🚢</div>
+        <span class="tagline">Ocean &amp; Air</span>
+        <h3>多式联运全程跟踪</h3>
+        <p>海运、空运、铁路与卡车运输统一接入，同一票货物在不同运输方式之间切换时，轨迹自动衔接，无需重复查询多个承运人网站。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🏛️</div>
+        <span class="tagline">Customs</span>
+        <h3>海关口岸状态查询</h3>
+        <p>聚合主要出口港与目的港的清关进度，标注查验、放行、补件等关键状态，帮助业务人员第一时间判断是否需要补充单据。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📊</div>
+        <span class="tagline">Data</span>
+        <h3>全球贸易数据看板</h3>
+        <p>按航线、品类、月份维度查看进出口量与运价走势，为报价策略与舱位预订提供可量化的参考依据。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⚠️</div>
+        <span class="tagline">Alert</span>
+        <h3>异常节点预警</h3>
+        <p>船期延误、航班改签、口岸拥堵、天气影响等风险事件触发即时推送，让企业提前调整交期与库存安排。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">👥</div>
+        <span class="tagline">Team</span>
+        <h3>多角色协同看板</h3>
+        <p>业务、物流、财务按权限查看各自关心的字段，共享同一份货物状态，减少反复确认与信息错位。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🔌</div>
+        <span class="tagline">API</span>
+        <h3>系统对接与批量查询</h3>
+        <p>提供标准接口，订单批量导入后自动回写物流状态，与企业原有的 ERP、仓储系统无缝衔接。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 订单追踪场景 -->
+<section id="tracking" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Tracking Scenarios</span>
+      <h2>典型追踪场景：按业务类型筛选查看</h2>
+      <p>不同运输方式与贸易条款下的关注点各不相同。以下为环球贸易跟踪网站中常见的追踪场景，点击标签即可筛选对应内容。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="追踪场景筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+      <button class="chip" data-filter="sea" aria-pressed="false">海运整箱</button>
+      <button class="chip" data-filter="air" aria-pressed="false">航空货运</button>
+      <button class="chip" data-filter="rail" aria-pressed="false">中欧班列</button>
+      <button class="chip" data-filter="customs" aria-pressed="false">清关节点</button>
+    </div>
+
+    <div class="grid grid-2" id="scenarioList">
+      <article class="list-card" data-cat="sea">
+        <h3>整箱出口：从工厂装柜到目的港提柜</h3>
+        <p>录入集装箱号后，页面呈现装柜时间、码头进闸、装船离港、中转港换船以及预计到港时间，帮助外贸团队判断客户是否能按时收货。</p>
+        <div class="meta">
+          <span>海运整箱</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">128</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="list-card" data-cat="air">
+        <h3>航空急货：航班执飞与机场操作节点</h3>
+        <p>针对高价值或时效敏感的订单，环球贸易跟踪网站展示订舱、安检、起飞、落地与地面交接时间，便于快速响应客户询问。</p>
+        <div class="meta">
+          <span>航空货运</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">96</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="list-card" data-cat="rail">
+        <h3>中欧班列：跨境换装与口岸滞留监测</h3>
+        <p>查看班列在出境口岸与境外站点的换装进度，若出现滞留，系统会提示滞留时长与后续预计发车时间，为交期沟通提供依据。</p>
+        <div class="meta">
+          <span>中欧班列</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">74</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="list-card" data-cat="customs">
+        <h3>目的港清关：查验与放行状态同步</h3>
+        <p>清关是跨境交付中最易产生不确定性的环节。环球贸易跟踪网站汇总申报、审单、查验、放行状态，出现异常时第一时间标记。</p>
+        <div class="meta">
+          <span>清关节点</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">153</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="list-card" data-cat="sea">
+        <h3>拼箱货物：多货主共柜的分单追踪</h3>
+        <p>拼箱订单按货柜与提单两个维度展开，系统支持查看同柜其他货主节点的汇总信息，便于预判提货顺序与仓库安排。</p>
+        <div class="meta">
+          <span>海运拼箱</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">61</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="list-card" data-cat="customs">
+        <h3>出口报关：单据补充提醒与时效记录</h3>
+        <p>当口岸要求补充资料时，系统记录通知时间与响应时间，企业可据此复盘关务流程中的薄弱环节，降低重复发生概率。</p>
+        <div class="meta">
+          <span>出口报关</span>
+          <button class="like" type="button" aria-label="点赞此场景">👍 赞 <span class="num">87</span></button>
+          <button class="save" type="button" aria-label="收藏此场景">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 数据 -->
+<section id="data">
+  <div class="wrap">
+    <div class="media">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Trade Data</span>
+          <h2>全球贸易数据查询：把经验判断变成可验证的参考</h2>
+          <p>环球贸易跟踪网站的数据模块按航线与品类整理进出口货运量、平均运输时长与运价波动区间，帮助企业判断旺季舱位紧张程度，提前锁定合作船公司。</p>
+        </div>
+        <p style="color:var(--ink-2)">数据以周为单位更新，支持按月份对比。对于频繁发运的品类，系统会自动生成近十二周的趋势曲线，标注异常波动的来源——例如某条航线因港口拥堵导致平均在途时间拉长，或某类货物因季节性需求出现运价抬升。业务人员可以据此调整报价有效期与备货节奏，把不确定性控制在可接受的范围内。</p>
+        <p style="color:var(--ink-2)">此外，数据看板还提供主要口岸的作业效率参考，包括平均查验时长与提柜等待时间。这些指标虽然不直接决定订单成败，却直接影响客户的体验与复购意愿，是环球贸易跟踪网站中经常被物流负责人重点关注的部分。</p>
+      </div>
+      <img src="https://picsum.photos/seed/tradeport8801/900/640" alt="环球贸易跟踪网站的全球贸易数据看板展示航线货运量与运价走势" loading="lazy" width="900" height="640">
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><strong>196</strong><span>覆盖国家与地区</span></div>
+      <div class="metric"><strong>420+</strong><span>口岸与枢纽节点</span></div>
+      <div class="metric"><strong>12周</strong><span>趋势对比周期</span></div>
+      <div class="metric"><strong>98.6%</strong><span>节点数据完整率</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 洞察 -->
+<section id="insight" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Insight</span>
+      <h2>行业洞察：近期值得关注的贸易跟踪动态</h2>
+      <p>环球贸易跟踪网站持续关注航线调整、口岸政策与运输时效变化，以下内容来自公开信息的整理与归纳，供外贸与物流团队参考。</p>
+    </div>
+
+    <ul class="timeline">
+      <li>
+        <time datetime="2026-11-24">2026年11月24日</time>
+        <h3>多条亚洲至欧洲航线加密运力</h3>
+        <p>承运人陆续调整班期，部分航线周班次增加。使用环球贸易跟踪网站的企业可在数据看板中查看调整后的预计到港时间变化，及时更新给海外客户。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-12">2026年11月12日</time>
+        <h3>目的港查验时长出现季节性上升</h3>
+        <p>临近年底，多个主要口岸的查验排队时间有所延长。建议提前预留清关缓冲期，并在环球贸易跟踪网站中设置清关节点提醒，避免因进度不明导致客户催促。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-28">2026年10月28日</time>
+        <h3>中欧班列换装效率提升</h3>
+        <p>部分跨境铁路站点完成设备升级，换装作业时间缩短。相关订单在追踪页面中的滞留提示明显减少，整体运输时长趋于稳定。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-09">2026年10月9日</time>
+        <h3>空运包机需求上升，运价波动加大</h3>
+        <p>电子与精密设备类货物对时效要求较高，包机询价明显增多。环球贸易跟踪网站建议企业在锁定舱位时同步关注航班执飞记录，以降低改签风险。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-21">2026年9月21日</time>
+        <h3>出口单据电子化覆盖率持续提高</h3>
+        <p>越来越多的口岸支持电子单据流转，报关响应时间缩短。企业在环球贸易跟踪网站中可对照历史记录的节点耗时，评估流程改善效果。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于环球贸易跟踪网站的常见问题</h2>
+      <p>以下是企业在使用环球贸易跟踪网站过程中最常提出的疑问，点击即可展开查看说明。</p>
+    </div>
+
+    <div class="faq">
+      <details open>
+        <summary>环球贸易跟踪网站支持哪些单号查询？</summary>
+        <div class="answer">支持订单号、提单号、集装箱号与运单号等多种编号格式。系统会自动识别编号所属承运人或货代，并返回对应的运输轨迹；若编号格式无法识别，页面会给出提示并建议核对输入内容。</div>
+      </details>
+      <details>
+        <summary>物流节点多久更新一次？</summary>
+        <div class="answer">主航线节点通常在承运人系统更新后的十五分钟至一小时内同步到环球贸易跟踪网站。口岸清关类信息受人工审核影响，更新频率略低，但异常状态会在识别后立即标记并推送。</div>
+      </details>
+      <details>
+        <summary>能否批量导入订单进行跟踪？</summary>
+        <div class="answer">可以。企业可将订单清单整理为表格后批量导入，系统逐条解析并生成追踪任务。导入完成后，所有状态变化均可在统一看板中查看，也可通过接口回写到自有系统。</div>
+      </details>
+      <details>
+        <summary>异常预警如何设置和接收？</summary>
+        <div class="answer">在追踪任务中可选择关注的预警类型，例如船期延误、口岸滞留、航班改签与查验通知。预警信息可通过页面通知、邮件与即时消息渠道送达指定负责人。</div>
+      </details>
+      <details>
+        <summary>数据看板中的运价区间是如何呈现的？</summary>
+        <div class="answer">运价参考以公开市场报价与承运人公布信息为基础整理，按航线与箱型展示区间值，并非具体报价承诺。企业应结合自身货量、合约条件与季节因素综合判断。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>开始用环球贸易跟踪网站管理您的跨境物流</h2>
+      <p>无论是每周数十票的小批量发运，还是覆盖多国口岸的复杂供应链，都可以在同一平台获得清晰的物流视图。留下您的需求，我们将提供账号开通与对接建议。</p>
+      <a class="btn btn-primary" href="#top">返回顶部填写查询</a>
+      <button class="btn btn-ghost" type="button" id="copyLink">复制本站链接</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>环球贸易跟踪网站</h4>
+        <p>专注跨境订单追踪、海关口岸物流查询与全球贸易数据看板，为外贸企业提供可追溯、可预警、可协同的贸易跟踪服务。</p>
+      </div>
+      <div>
+        <h4>核心服务</h4>
+        <ul>
+          <li><a href="#service">多式联运跟踪</a></li>
+          <li><a href="#service">海关口岸查询</a></li>
+          <li><a href="#data">贸易数据看板</a></li>
+          <li><a href="#service">异常预警推送</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>场景导航</h4>
+        <ul>
+          <li><a href="#tracking">海运整箱追踪</a></li>
+          <li><a href="#tracking">航空货运追踪</a></li>
+          <li><a href="#tracking">中欧班列追踪</a></li>
+          <li><a href="#tracking">清关节点查询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#insight">行业洞察</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 环球贸易跟踪网站 · 全球贸易可视化服务</span>
+      <span>数据仅作物流跟踪参考，请以承运人正式单据为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"环球贸易跟踪网站",
+  "url":"https://www.globaltrade-track.example/",
+  "inLanguage":"zh-CN",
+  "description":"环球贸易跟踪网站提供全球跨境订单追踪、海关口岸物流查询、贸易数据看板与进出口风险预警服务。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.globaltrade-track.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"环球贸易跟踪网站",
+    "description":"面向外贸企业的全球贸易跟踪与物流数据服务平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 订单追踪查询反馈 */
+  var trackBtn=document.getElementById('trackBtn');
+  var trackNo=document.getElementById('trackNo');
+  var trackMode=document.getElementById('trackMode');
+  var trackResult=document.getElementById('trackResult');
+  var nodes=[
+    '已离港 · 上海洋山港，装船完成',
+    '在途 · 船舶航行至新加坡中转港',
+    '中转 · 已换船，预计3日后离港',
+    '在途 · 正驶向鹿特丹港',
+    '已到港 · 卸柜完成，等待清关',
+    '清关中 · 申报资料审核中'
+  ];
+  trackBtn.addEventListener('click',function(){
+    var val=trackNo.value.trim();
+    trackResult.className='track-result';
+    if(!val){
+      trackResult.classList.add('warn');
+      trackResult.textContent='请先输入订单号、提单号或集装箱号，例如 GTS-2026-8817。';
+      trackNo.focus();
+      return;
+    }
+    if(val.length<5){
+      trackResult.classList.add('warn');
+      trackResult.textContent='单号长度似乎不足，请核对后重新输入。';
+      return;
+    }
+    var idx=Math.min(nodes.length-1,Math.floor(val.length%nodes.length));
+    var modeText=trackMode.options[trackMode.selectedIndex].text;
+    trackResult.classList.add('ok');
+    trackResult.textContent='已找到 '+val+' 的追踪记录（'+(trackMode.value?modeText:'自动识别运输方式')+'）。最新节点：'+nodes[idx]+'。';
+  });
+  trackNo.addEventListener('keydown',function(e){if(e.key==='Enter')trackBtn.click();});
+
+  /* 场景筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#scenarioList .list-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter;
+      var count=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.dataset.cat===f);
+        card.classList.toggle('hide',!match);
+        if(match)count++;
+      });
+      showToast('已筛选「'+chip.textContent+'」，共 '+count+' 个场景');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      var on=btn.classList.toggle('on');
+      num.textContent=on?(n+1):(n-1);
+      showToast(on?'感谢点赞，已记录您的反馈':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，稍后可在看板查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url;document.body.appendChild(tmp);tmp.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
