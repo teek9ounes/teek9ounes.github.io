@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免脱直入旗袍服_一秒穿脱的站姿旗袍_便捷改良旗袍体验</title>
+<meta name="description" content="免脱直入旗袍服采用一秒穿脱的站姿穿脱设计，保留立领盘扣与修身剪裁，适合通勤、茶会与旅拍场景，详解尺码选择、面料与护理。">
+<meta name="keywords" content="免脱直入旗袍服,站姿穿脱旗袍,一秒穿脱旗袍,改良旗袍,旗袍穿脱体验">
+<meta name="author" content="免脱直入旗袍服">
+<meta name="theme-color" content="#7a1f36">
+<link rel="canonical" href="https://mientuo-qipao.example/">
+<meta property="og:title" content="免脱直入旗袍服_一秒穿脱的站姿旗袍_便捷改良旗袍体验">
+<meta property="og:description" content="立领盘扣不变，穿脱只用一个侧开口开合结构，通勤与旅拍都从容。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#7a1f36;
+    --brand-2:#a8395a;
+    --brand-soft:#f6e7ec;
+    --ink:#1f1b21;
+    --ink-2:#4a4048;
+    --line:#e4d8dc;
+    --bg:#fbf9fa;
+    --card:#ffffff;
+    --gold:#b3823f;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(122,31,54,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.32;margin:0 0 .6em}
+  h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.45rem,2.6vw,2.05rem)}
+  h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+  p{margin:0 0 1em}
+  ul{margin:0 0 1em;padding-left:1.15em}
+  :focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:.5rem;top:.5rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+    padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-size:.95rem;cursor:pointer;
+    transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+    font-family:inherit;
+  }
+  .btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,31,54,.24)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+  .btn.ghost:hover{background:var(--brand-soft)}
+  .btn.small{padding:.42rem .9rem;font-size:.85rem}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,249,250,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;min-height:68px}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.04em;white-space:nowrap}
+  .logo .mark{
+    width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+    background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--gold),var(--brand));
+    display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.55rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+    transition:background .18s ease,color .18s ease;
+  }
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand)}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .burger{
+    display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 480px at 82% -12%,rgba(168,57,90,.16),transparent 60%),
+      radial-gradient(700px 380px at 6% 110%,rgba(179,130,63,.14),transparent 62%),
+      linear-gradient(180deg,#fff 0%,var(--brand-soft) 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+    color:var(--brand);background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.35rem .9rem;margin-bottom:1.1rem;
+  }
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--ink-2);max-width:56ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .hero-figure{
+    position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    background:#fff;border:1px solid var(--line);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+    border-radius:12px;padding:.6rem .85rem;font-size:.82rem;color:var(--brand);
+    border:1px solid var(--line);box-shadow:0 6px 18px rgba(31,27,33,.12);
+  }
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2.2rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+  .stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.82rem;color:var(--ink-2)}
+
+  /* ---------- Section base ---------- */
+  section{scroll-margin-top:82px}
+  .sec{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,2.4vw,2rem)}
+  .sec-head p{color:var(--ink-2)}
+  .tag{
+    display:inline-block;font-size:.76rem;letter-spacing:.14em;color:var(--brand);
+    background:var(--brand-soft);border-radius:999px;padding:.28rem .8rem;margin-bottom:.7rem;
+  }
+
+  /* ---------- Cards grid ---------- */
+  .grid{display:grid;gap:1.1rem}
+  .grid.g3{grid-template-columns:repeat(3,1fr)}
+  .grid.g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e9c4d0}
+  .card h3{color:var(--brand)}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+  .card .ico{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-size:1.1rem;margin-bottom:.8rem;
+  }
+
+  /* ---------- Filter ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+  .search{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .4rem .35rem .9rem;min-width:min(100%,300px);flex:1 1 240px;
+  }
+  .search input{border:0;outline:0;background:transparent;font:inherit;flex:1;min-width:0;padding:.35rem 0}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    font-size:.86rem;padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);cursor:pointer;font-family:inherit;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .empty{color:var(--ink-2);font-size:.92rem;padding:1rem 0}
+
+  .look-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+  .look-card .thumb{overflow:hidden;background:var(--brand-soft)}
+  .look-card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .45s ease}
+  .look-card:hover .thumb img{transform:scale(1.05)}
+  .look-body{padding:1.1rem 1.15rem 1.25rem}
+  .look-body .meta{display:flex;flex-wrap:wrap;gap:.45rem;font-size:.78rem;color:var(--brand);margin-bottom:.5rem}
+  .look-body .meta span{background:var(--brand-soft);border-radius:999px;padding:.15rem .65rem}
+  .look-body p{font-size:.93rem;color:var(--ink-2)}
+  .like-row{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+  .like-btn,.save-btn{
+    display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.35rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+    color:var(--ink-2);transition:all .18s ease;
+  }
+  .like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .like-btn[aria-pressed="true"]{background:#fdeef2;border-color:var(--brand-2);color:var(--brand)}
+  .save-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ---------- Feature split ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .checklist{list-style:none;padding:0}
+  .checklist li{position:relative;padding-left:1.8rem;margin-bottom:.85rem;color:var(--ink-2)}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.1em;width:1.25rem;height:1.25rem;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.75rem;
+  }
+
+  /* ---------- Timeline ---------- */
+  .timeline{display:grid;gap:1rem}
+  .tl-item{
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.1rem 1.2rem;
+  }
+  .tl-item .num{
+    width:40px;height:40px;border-radius:12px;background:var(--brand);color:#fff;display:grid;
+    place-items:center;font-weight:700;
+  }
+  .tl-item h3{margin-bottom:.25rem;font-size:1.05rem}
+  .tl-item p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.75rem;max-width:880px}
+  details.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem}
+  details.q summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary::after{content:"+";font-size:1.2rem;line-height:1;color:var(--brand-2);transition:transform .2s ease}
+  details.q[open] summary::after{transform:rotate(45deg)}
+  details.q p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+  /* ---------- Band CTA ---------- */
+  .band{
+    background:linear-gradient(120deg,var(--brand),#5c1528 60%,#43101e);
+    color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+  }
+  .band h2{color:#fff}
+  .band p{color:rgba(255,255,255,.86)}
+  .band .btn{background:#fff;color:var(--brand)}
+  .band .btn:hover{background:var(--brand-soft)}
+  .band .actions{display:flex;flex-direction:column;gap:.7rem}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:#241a1e;color:#d9c9ce;padding:2.6rem 0 1.6rem;margin-top:clamp(2rem,4vw,3rem)}
+  footer.site a{color:#f0dfe4}
+  footer.site a:hover{color:#fff;text-decoration:underline}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h3{color:#fff;font-size:1rem}
+  .foot-grid ul{list-style:none;padding:0;font-size:.9rem}
+  .foot-grid li{margin-bottom:.45rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#b9a5ab}
+
+  /* ---------- Toast & modal ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+    background:#241a1e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    z-index:200;transition:transform .28s ease;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(36,26,30,.55);display:none;
+    z-index:150;padding:1.2rem;overflow:auto;
+  }
+  .modal-mask.show{display:grid;place-items:center}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{color:var(--brand);margin-bottom:.6rem}
+  .modal p{font-size:.94rem;color:var(--ink-2)}
+  .modal-close{margin-top:.9rem;display:flex;justify-content:flex-end}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+    box-shadow:0 8px 22px rgba(122,31,54,.34);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+    z-index:120;font-size:1.05rem;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .grid.g3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .band{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 1rem 1rem;box-shadow:0 14px 26px rgba(31,27,33,.1);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.7rem .9rem}
+    .split{grid-template-columns:1fr}
+    .grid.g3,.grid.g2{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    body{font-size:.98rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://mientuo-qipao.example/#website",
+      "name":"免脱直入旗袍服",
+      "url":"https://mientuo-qipao.example/",
+      "inLanguage":"zh-CN",
+      "description":"免脱直入旗袍服品牌官网，专注站姿一秒穿脱的改良旗袍，兼顾立领盘扣的传统形制与现代通勤场景。",
+      "publisher":{"@id":"https://mientuo-qipao.example/#org"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://mientuo-qipao.example/#org",
+      "name":"免脱直入旗袍服",
+      "logo":"https://mientuo-qipao.example/logo.png",
+      "description":"以侧开口开合结构实现免脱直入穿着的旗袍品牌，主打修身剪裁、亲肤面料与可日常穿着的中式通勤衣装。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"免脱直入旗袍服真的不用脱鞋就能穿吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。侧开口开合结构自腰侧延伸至下摆，穿着时从侧向跨入即可，无需抬腿、无需脱鞋，站立姿势下约十秒完成穿脱。"}
+        },
+        {
+          "@type":"Question",
+          "name":"穿脱方便会不会影响旗袍的修身效果？",
+          "acceptedAnswer":{"@type":"Answer","text":"开合结构走向与侧省道重合，闭合后贴合并隐藏于侧缝，正面与背面保持连续线条，立领与盘扣形制完整保留。"}
+        },
+        {
+          "@type":"Question",
+          "name":"免脱直入旗袍服适合哪些场合？",
+          "acceptedAnswer":{"@type":"Answer","text":"通勤、会议、茶会、旅拍、婚礼家人席、年会与日常社交均可穿着，搭配针织开衫或西装外套即可切换正式程度。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="免脱直入旗袍服 首页">
+      <span class="mark">旗</span>
+      <span>免脱直入旗袍服</span>
+    </a>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#design" class="active">穿脱设计</a></li>
+        <li><a href="#looks">款式系列</a></li>
+        <li><a href="#fabric">面料工艺</a></li>
+        <li><a href="#scenes">场景搭配</a></li>
+        <li><a href="#guide">尺码指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">站姿穿脱 · 改良旗袍</span>
+        <h1>免脱直入旗袍服：立领盘扣不改，穿脱只需一个侧向动作</h1>
+        <p class="lead">免脱直入旗袍服从传统旗袍的侧缝结构中生长出来。我们把开合位置设在腰侧，让穿着者在站立状态下跨入、合拢、扣好盘扣，不到十秒完成穿脱，无需抬腿，也无需脱下鞋履。版型仍按旗袍的胸腰臀比例贴身收紧，行走时下摆开衩随步幅展开，日常通勤与正式场合都能穿着。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#looks">查看款式系列</a>
+          <a class="btn ghost" href="#design">了解穿脱原理</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>10″</b><span>平均穿脱用时</span></div>
+          <div class="stat"><b>4</b><span>主流面料体系</span></div>
+          <div class="stat"><b>12</b><span>尺码跨度</span></div>
+          <div class="stat"><b>96%</b><span>试穿满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/qipao-hero/1000/750" alt="模特站立穿着免脱直入旗袍服，展示侧开口开合结构与立领盘扣细节" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge">侧开口开合 · 站立跨入 · 秒穿秒脱</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="design">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">穿脱设计</span>
+        <h2>免脱直入的核心，是把开合放回它本该在的位置</h2>
+        <p>传统旗袍本就存在侧身开口，我们只是把这道开口从装饰推回功能本身。免脱直入旗袍服的开合线沿侧省道布置，闭合后与侧缝重合，视觉上几乎看不出额外结构，却让穿着动作从"套头、抬腿、坐姿"变成"跨入、合拢、扣合"。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◁</div>
+          <h3>侧向跨入</h3>
+          <p>下身完全打开后，双脚站在原地即可跨入裙摆。雨天、雪天、换衣间狭小、高跟鞋不便时，免脱直入的穿法比任何拉链都更快。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>贴合式闭合</h3>
+          <p>闭合件采用隐形齿合与暗扣双保险，从腰侧延伸至胯部，贴合身体曲线。行走与坐姿时不会出现开口错位或走光隐患。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>形制完整保留</h3>
+          <p>立领高度、斜襟走向、盘扣间距与开衩位置均按传统比例保留，免脱直入改动只发生在侧面，正面气质不被削弱。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="looks" style="background:linear-gradient(180deg,transparent,#f7eef1 60%,transparent)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">款式系列</span>
+        <h2>四个系列，覆盖从日常通勤到正式场合</h2>
+        <p>用筛选找到你需要的那一件：输入关键词，或按场景标签筛选。每个系列都为免脱直入结构重新调整了省道走向与下摆开衩角度。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search" for="lookSearch">
+          <span aria-hidden="true">⌕</span>
+          <input id="lookSearch" type="search" placeholder="搜索款式，如 通勤、缎面、旅拍" aria-label="搜索款式系列">
+        </label>
+        <div class="chips" role="group" aria-label="场景标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" data-tag="旅拍" aria-pressed="false">旅拍</button>
+          <button class="chip" data-tag="正式" aria-pressed="false">正式场合</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="lookGrid">
+        <article class="card look-card" data-tags="通勤 日常" data-title="云间 亚麻免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-a/720/540" alt="云间亚麻免脱直入旗袍服，浅灰蓝色立领盘扣短袖款" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>通勤</span><span>亚麻混纺</span></div>
+            <h3>云间 · 亚麻日常款</h3>
+            <p>亚麻混纺降低打理难度，短袖及肘，直身微收腰。适合通勤与周末市集，清凉透气是它的主要优点。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">128</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card look-card" data-tags="旅拍 正式" data-title="绯光 缎面免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-b/720/540" alt="绯光缎面免脱直入旗袍服，酒红色长款斜襟与盘扣细节" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>旅拍</span><span>醋酸缎</span></div>
+            <h3>绯光 · 醋酸缎长款</h3>
+            <p>醋酸缎面自带柔光，长款及踝配侧开衩。镜头下反光层次丰富，适合旅拍与节庆拍摄。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">342</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card look-card" data-tags="正式" data-title="墨笺 提花免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-c/720/540" alt="墨笺提花免脱直入旗袍服，深墨绿暗纹提花面料与高立领" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>正式</span><span>暗纹提花</span></div>
+            <h3>墨笺 · 暗纹提花</h3>
+            <p>提花肌理在室内光下隐约浮现，高立领拉长颈部线条，适合婚礼家人席、年会与答谢宴。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">216</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card look-card" data-tags="日常 通勤" data-title="青柑 弹力棉免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-d/720/540" alt="青柑弹力棉免脱直入旗袍服，浅青绿色中长款，适合日常穿着" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>日常</span><span>弹力棉</span></div>
+            <h3>青柑 · 弹力棉中款</h3>
+            <p>弹力棉亲肤可机洗，中长款便于骑行与快走。全系列里最日常的一件，也是初次尝试者的入门首选。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">189</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card look-card" data-tags="旅拍 日常" data-title="白露 蕾丝免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-e/720/540" alt="白露蕾丝免脱直入旗袍服，米白色外层蕾丝叠衬，轻盈透气质感" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>旅拍</span><span>蕾丝叠衬</span></div>
+            <h3>白露 · 蕾丝叠衬</h3>
+            <p>蕾丝外层配肤色衬里，透而不露。领口蕾丝贴合锁骨，适合春夏户外与海边拍摄场景。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">97</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card look-card" data-tags="正式 通勤" data-title="玄墨 呢料免脱直入旗袍服">
+          <div class="thumb"><img src="https://picsum.photos/seed/qipao-f/720/540" alt="玄墨呢料免脱直入旗袍服，炭黑色长袖秋冬款，搭配同色围巾" loading="lazy" width="720" height="540"></div>
+          <div class="look-body">
+            <div class="meta"><span>通勤</span><span>羊毛混纺</span></div>
+            <h3>玄墨 · 秋冬长袖</h3>
+            <p>羊毛混纺呢料配合全里衬，秋冬可内搭高领打底。加长袖与加宽开衩让免脱直入在厚料上依然顺畅。</p>
+            <div class="like-row">
+              <button class="like-btn" aria-pressed="false" type="button"><span aria-hidden="true">♡</span> 喜欢 <b class="count">153</b></button>
+              <button class="save-btn" aria-pressed="false" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的款式，试试"通勤""缎面"或"旅拍"。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="fabric">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://picsum.photos/seed/qipao-fabric/900/720" alt="免脱直入旗袍服的面料细节展示，包含立领盘扣、隐形齿合与侧缝走线" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="tag">面料与工艺</span>
+        <h2>让开合结构不喧宾夺主：面料、里衬与走线的三重控制</h2>
+        <p>侧开口开合对用料有额外要求。面料过软会让开合边塌陷，过硬则失去旗袍应有的垂坠感，因此每个系列都在贴合度、回弹性与垂感之间重新取平衡，并在开合边缘加贴牵带稳定。</p>
+        <ul class="checklist">
+          <li>开合边缘加贴同色牵带，防止长期穿脱后产生波浪变形。</li>
+          <li>里衬选用透气人丝，开合区内侧做包边，减少皮肤摩擦。</li>
+          <li>盘扣沿用传统手缝工艺，扣脚内衬加固线，避免反复开合松脱。</li>
+          <li>闭合件隐藏于侧缝，正面斜襟仍为装饰性闭合，视觉层次与旧制一致。</li>
+          <li>下摆开衩角度按系列调整：中款控制在膝关节上方，长款顺势加长以配合步幅。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="scenes" style="background:#f7eef1">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">场景搭配</span>
+        <h2>一件免脱直入旗袍服，如何穿进不同生活片段</h2>
+        <p>穿脱的便利只有落在具体场景里才算数。下面四种情境，说明同一结构在不同生活节奏中的实际收益。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="num">1</div>
+          <div>
+            <h3>工作日通勤：会议室与地铁之间的十分钟</h3>
+            <p>早上出门时间被压缩时，免脱直入旗袍服的站姿穿脱能省下换衣与整理的时间。到公司后仅需搭配一双低跟鞋和一件薄西装外套，就完成了从通勤到会议的状态切换；下班后脱鞋再穿、或临时需要换装的场合，也不再需要寻找隔间。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="num">2</div>
+          <div>
+            <h3>周末旅拍：巷口换装的从容</h3>
+            <p>旅拍现场常有临时换装需求，狭窄的更衣车里抬腿换裙几乎不可能完成。侧向跨入的穿法让人可以站在车外完成更换，节省时间也避免面料摩擦地面。若拍摄地为古镇或园区，深色 acetate 缎面在逆光下的表现会更出片。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="num">3</div>
+          <div>
+            <h3>正式场合：把结构藏在礼仪里</h3>
+            <p>婚礼家人席、答谢宴与年会上，旗袍的端庄来自立领、斜襟与收腰比例。免脱直入的改变发生在侧面，敬酒、入席、起身时不牵制步幅；久坐之后也能原地整理衣摆，不必起身走到洗手间重新穿脱。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="num">4</div>
+          <div>
+            <h3>日常穿着：从第一天就建立的习惯</h3>
+            <p>许多穿着者第一次尝试旗袍时担心"穿不了、走不动"。弹力棉与亚麻系列把难度降到最低，配合侧向开合，抬手、下蹲、上下楼梯都没有拘束感。习惯建立之后，再过渡到缎面与提花款会自然很多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">尺码与护理</span>
+        <h2>选对尺码，免脱直入才真正好用</h2>
+        <p>开合结构的顺滑程度与尺码贴合度相关。以下为通用量法与护理要点，可作为下单前的参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">↔</div>
+          <h3>量体三处：胸围、腰围、臀围</h3>
+          <p>旗袍为贴身剪裁，请以最贴身衣物外的数据为准。三个围度中臀围最关键——侧向开合能否顺畅跨入，取决于臀围余量是否留出 2 到 4 厘米。身高与净高决定裙长，长款及踝、中款及膝下，实测时请穿上常穿的鞋。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>尺码区间与弹性补偿</h3>
+          <p>全系列提供 12 个尺码，胸腰臀差值按亚洲体型分布校准。弹力棉与亚麻混纺具备 3% 至 6% 的横向弹性，可在相邻两码间灵活选择；醋酸缎与羊毛混纺无弹性，建议按实测数据归码或选大一档。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❋</div>
+          <h3>日常拆分护理</h3>
+          <p>开合结构分成两部分处理：闭合件为可拆卸齿合，如需机洗请先取下并单独装袋；面料本体按材质分洗，弹力棉可机洗冷水，缎面与提花建议干洗或手洗，水温不超过 30℃，洗后平铺阴干，避免暴晒造成盘扣布面褪色。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⏱</div>
+          <h3>穿脱动作训练与保养</h3>
+          <p>首次穿着建议在镜前练习两次：跨入—合拢—扣盘扣，形成肌肉记忆后平均约十秒完成。日常收纳以衣架吊挂为主，避免折叠压弯盘扣；每季检查牵带与齿合齿口，如有磨损可从站点预留的修补渠道更换同款部件。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2rem">
+        <div>
+          <h2>把免脱直入旗袍服带进你的日常</h2>
+          <p>告诉我们你的围度与常穿场景，我们会给出对应系列与尺码建议，并附带该系列的穿脱演示与护理清单。</p>
+        </div>
+        <div class="actions">
+          <button class="btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn" id="shareBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于免脱直入旗袍服的六个问题</h2>
+        <p>我们整理了试穿咨询中出现频率最高的问题，涉及穿脱方式、贴合度、场景适配与护理。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>免脱直入旗袍服真的不用脱鞋就能穿吗？</summary>
+          <p>可以。侧开口开合结构自腰侧延伸至下摆，穿着时从侧向跨入即可，无需抬腿，也无需脱鞋。站姿状态下约十秒完成穿脱，在狭窄更衣间、雨天或穿高跟鞋时尤其便利。</p>
+        </details>
+        <details class="q">
+          <summary>穿脱方便会不会牺牲旗袍的修身效果？</summary>
+          <p>不会。开合走向与侧省道重合，闭合后贴合并藏于侧缝，正面与背面保持连续线条。立领高度、斜襟走向与盘扣数量均按传统比例保留，侧面改动不影响整体气质。</p>
+        </details>
+        <details class="q">
+          <summary>开合结构会不会在行走时错位或走光？</summary>
+          <p>闭合件采用隐形齿合与暗扣双保险，下摆开衩位于侧开口下方独立设置，两者逻辑分开。试穿数据显示，正常行走与坐姿下开口稳定，开衩位置经反复测试后固定在安全范围内。</p>
+        </details>
+        <details class="q">
+          <summary>免脱直入旗袍服适合哪些场合？</summary>
+          <p>通勤、会议、茶会、旅拍、婚礼家人席、年会与日常社交均可穿着。搭配针织开衫或西装外套时可降低正式度，搭配盘发与高跟可切换为礼服状态。</p>
+        </details>
+        <details class="q">
+          <summary>冬天穿会不会觉得不方便？</summary>
+          <p>秋冬款采用羊毛混纺呢料并加全里衬，开合边加贴牵带保证厚料下依然顺滑。建议内搭高领打底或修身针织，外搭大衣，穿脱步骤不变，仍可在站立状态下完成。</p>
+        </details>
+        <details class="q">
+          <summary>第一次买不知道怎么选尺码，有建议吗？</summary>
+          <p>优先量胸围、腰围与臀围三处，以臀围余量 2 至 4 厘米为基准归码。弹力棉与亚麻混纺可在相邻两码间灵活选择，缎面与呢料建议按实测数据或选大一档。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免脱直入旗袍服</h3>
+        <p style="font-size:.9rem">以侧开口开合实现站姿一秒穿脱的改良旗袍品牌。立领盘扣不改，剪裁贴合身体，让免脱直入旗袍服进入通勤、旅拍与正式场合。</p>
+      </div>
+      <div>
+        <h3>品牌内容</h3>
+        <ul>
+          <li><a href="#design">穿脱设计原理</a></li>
+          <li><a href="#looks">款式系列一览</a></li>
+          <li><a href="#fabric">面料与工艺</a></li>
+          <li><a href="#scenes">场景搭配建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#guide">尺码与量体指南</a></li>
+          <li><a href="#guide">清洗与护理</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">预约线下试穿</a></li>
+          <li><a href="#top">尺码咨询</a></li>
+          <li><a href="#top">部件修补申请</a></li>
+          <li><a href="#top">内容纠错反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免脱直入旗袍服 · 保留所有权利</span>
+      <span>站姿穿脱 · 一秒穿脱旗袍 · 改良旗袍体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-close">
+      <button class="btn ghost small" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primaryNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 2. 款式筛选 + 搜索 */
+  var grid = document.getElementById('lookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.look-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('lookSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞与收藏状态切换 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      countEl.textContent = pressed ? n - 1 : n + 1;
+      likeBtn.querySelector('span').textContent = pressed ? '♡' : '♥';
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var on = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      saveBtn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏夹');
+    }
+  });
+
+  /* 4. 复制链接 Toast / 分享提示 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalText.textContent = '你可以把本页分享给同样关注旗袍穿脱体验的朋友：先点击"复制本页链接"，再粘贴到聊天窗口。我们欢迎把免脱直入旗袍服的真实穿着感受带进更多讨论。';
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) mask.classList.remove('show');
+  });
+
+  /* 5. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
